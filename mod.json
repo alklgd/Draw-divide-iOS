@@ -1,0 +1,39 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "*"
+	},
+	"version": "1.0.0",
+	"id": "user.draw-divide-ios",
+	"name": "Draw Divide (iOS)",
+	"developers": ["zmx", "mat"],
+	"description": "iOS port of Draw Divide: renders at the screen's native refresh rate while game logic keeps running at your FPS setting. Original by zmx and mat.",
+	"links": {
+		"source": "https://github.com/matcool/geode-mods"
+	},
+	"tags": [
+		"performance",
+		"offline"
+	],
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"type": "bool",
+			"default": true,
+			"description": "Enable the mod"
+		},
+		"override-visual-fps": {
+			"name": "Override Visual FPS",
+			"type": "bool",
+			"default": false,
+			"description": "Override the target visual FPS, instead of targetting the screen's refresh rate"
+		},
+		"visual-fps": {
+			"name": "Visual FPS",
+			"type": "int",
+			"default": 60,
+			"min": 1,
+			"enable-if": "override-visual-fps"
+		}
+	}
+}
